@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://omnologos.github.io/sitemap.xml
