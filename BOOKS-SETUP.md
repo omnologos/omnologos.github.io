@@ -1,0 +1,1 @@
+Extract at repository root. Replaces books.html, assets/css/books.css and six existing covers only. Data source: supplied omnologos_books_research.zip (11 December 2026). Display names follow author-approved titles and cover names; edition links use supplied ASINs. No missing editions invented. Full blurbs available in expandable sections.
